@@ -81,11 +81,12 @@ cd Portfolio
 
 Open `index.html` in a browser, or use the Live Server extension in VS Code. No package installation or build step is required. For live contact form submissions, an internet connection and a working Formspree endpoint are required.
 
-## Deployment
+## 🌐 Live Portfolio
 
-The portfolio is designed for GitHub Pages. To publish it, open the repository's **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. After deployment succeeds, visit:
+Explore my personal portfolio, technical skills,
+featured projects, and professional CV.
 
-**[https://ramiz-05.github.io/Portfolio/](https://ramiz-05.github.io/Portfolio/)**
+🔗 [Visit My Portfolio](https://ramiz-05.github.io/Portfolio/)
 
 ## Contact
 
