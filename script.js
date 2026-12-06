@@ -25,9 +25,9 @@ const translations = {
 
         btn_cv: "View My CV ↗",
 
-        proj1_title: "Piscine Cybersecurity",
+        proj2_title: "42 Piscine Cybersecurity",
 
-        proj2_title: "Ghurair — Interactive Web Security Labs",
+        proj1_title: "Ghurair — Interactive Web Security Labs",
 
         project_link: "View on GitHub ↗",
 
@@ -59,11 +59,11 @@ const translations = {
         skill4_item3: "Plan end-to-end database schemas and translate real-world problems into structured technical solutions.",
 
         projects_title: "Project Showcase",
-        proj1_tag: "Cybersecurity • Practical Training",
-        proj1_desc: "A portfolio of hands-on cybersecurity training, covering web fundamentals, Linux, Git, networking, cryptography, OSINT, and web security challenges.<br><strong>My work:</strong> completed practical exercises and documented security concepts and remediation in authorized training environments.",
+        proj2_tag: "42 Cybersecurity • Practical Training",
+        proj2_desc: "Hands-on cybersecurity training focused on web development, Linux environments, networking, and application security.<br><strong>• Shell & Git:</strong> Linux CLI, Bash scripting, file permissions, and version control.<br><strong>• Web Development:</strong> Semantic HTML, modern CSS, JavaScript, and DOM manipulation.<br><strong>• Cybersecurity:</strong> Networking, cryptography, OSINT, and web security challenges.<br><strong>• Security Practice:</strong> CTF challenges, vulnerability analysis, and remediation in authorized training environments.",
 
-        proj2_tag: "Team Project • Web Security",
-        proj2_desc: "An interactive educational platform demonstrating IDOR, Prototype Pollution, and Race Condition vulnerabilities through vulnerable and fixed modes.<br><strong>My role:</strong> front-end development, UI/UX, responsive lab interfaces, and JavaScript integration.",
+        proj1_tag: "Team Project • Web Security",
+        proj1_desc: "An interactive educational platform demonstrating IDOR, Prototype Pollution, and Race Condition vulnerabilities through vulnerable and fixed modes.<br><strong>My role:</strong> front-end development, UI/UX, responsive lab interfaces, and JavaScript integration.",
 
         proj3_tag: "Academic Project • Front-End Developer",
         proj3_title: "Campus-Connect",
@@ -111,9 +111,9 @@ const translations = {
 
         btn_cv: "عرض سيرتي الذاتية ↗",
 
-        proj1_title: "Piscine Cybersecurity",
+        proj2_title: "42 Piscine Cybersecurity",
 
-        proj2_title: "Ghurair — مختبرات أمن الويب التفاعلية",
+        proj1_title: "Ghurair — مختبرات أمن الويب التفاعلية",
 
         project_link: "عرض المشروع على GitHub ↗",
 
@@ -145,11 +145,11 @@ const translations = {
         skill4_item3: "تخطيط هيكلية قواعد البيانات الشاملة وتحويل المشكلات الواقعية إلى حلول تقنية منظمة.",
 
         projects_title: "معرض المشاريع",
-        proj1_tag: "الأمن السيبراني • تدريب عملي",
-        proj1_desc: "مستودع يوثّق التدريب العملي في الأمن السيبراني، ويشمل أساسيات الويب وLinux وGit والشبكات والتشفير وOSINT وتحديات أمن الويب.<br><strong>عملي:</strong> تنفيذ التمارين العملية وتوثيق المفاهيم الأمنية وطرق معالجة الثغرات ضمن بيئات تدريب مصرح بها.",
+        proj2_tag: "42 Cybersecurity • تدريب عملي",
+        proj2_desc: "تدريب عملي في الأمن السيبراني يركز على تطوير الويب وبيئات Linux والشبكات وأمن التطبيقات.<br><strong>• Shell & Git:</strong> استخدام سطر الأوامر وكتابة سكربتات Bash وإدارة صلاحيات الملفات والتحكم بالإصدارات.<br><strong>• Web Development:</strong> تطوير الواجهات باستخدام HTML وCSS وJavaScript والتعامل مع DOM.<br><strong>• Cybersecurity:</strong> الشبكات والتشفير وOSINT وتحديات أمن الويب.<br><strong>• Security Practice:</strong> تحديات CTF وتحليل الثغرات ومعالجتها ضمن بيئات تدريب مصرح بها.",
 
-        proj2_tag: "مشروع جماعي • أمن الويب",
-        proj2_desc: "منصة تعليمية تفاعلية لشرح ثغرات IDOR وPrototype Pollution وRace Condition من خلال وضعي النظام المصاب والمحمي.<br><strong>دوري:</strong> تطوير الواجهات الأمامية وتصميم تجربة المستخدم والواجهات المتجاوبة وربطها بتفاعلات JavaScript.",
+        proj1_tag: "مشروع جماعي • أمن الويب",
+        proj1_desc: "منصة تعليمية تفاعلية لشرح ثغرات IDOR وPrototype Pollution وRace Condition من خلال وضعي النظام المصاب والمحمي.<br><strong>دوري:</strong> تطوير الواجهات الأمامية وتصميم تجربة المستخدم والواجهات المتجاوبة وربطها بتفاعلات JavaScript.",
 
         proj3_tag: "مشروع أكاديمي • تطوير الواجهات",
         proj3_title: "Campus-Connect",
